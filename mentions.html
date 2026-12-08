@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentions légales et protection des données · Wazemi Mobility</title>
+<meta name="description" content="Mentions légales de Wazemi Mobility et protection des données personnelles des candidats et des visiteurs.">
+<link rel="canonical" href="https://wazemimobility.com/mentions.html">
+<meta name="theme-color" content="#123B63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@700;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Charte Wazemi Mobility V2.0 : bleu institutionnel, jaune commercial, vert de validation, noir encre, blanc minéral ; Lato pour les titres, Roboto pour le texte */
+:root {
+  --wazemi-blue: #123B63;
+  --wazemi-yellow: #F5C542;
+  --wazemi-green: #28764F;
+  --wazemi-ink: #19232D;
+  --wazemi-background: #F7F8F5;
+
+  --font-heading: 'Lato', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+
+  --radius-button: 8px;
+  --radius-card: 12px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+
+  --line: rgba(25, 35, 45, 0.14);
+  --ink-soft: rgba(25, 35, 45, 0.82);
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--wazemi-background); color: var(--wazemi-ink); font-family: var(--font-body); font-weight: 400; font-size: 17px; line-height: 1.6; }
+h1, h2, h3 { font-family: var(--font-heading); line-height: 1.2; text-wrap: balance; margin: 0 0 var(--spacing-md); color: var(--wazemi-blue); }
+h1 { font-weight: 900; font-size: clamp(2rem, 4.5vw, 3rem); }
+h2 { font-weight: 900; font-size: clamp(1.625rem, 3vw, 2rem); }
+h3 { font-weight: 700; font-size: clamp(1.25rem, 2.4vw, 1.5rem); }
+p { margin: 0 0 var(--spacing-md); max-width: 65ch; }
+a { color: var(--wazemi-blue); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--wazemi-yellow); outline-offset: 2px; }
+.wrap { width: min(1080px, 100% - 32px); margin-inline: auto; }
+section { padding: clamp(var(--spacing-xxl), 8vw, 96px) 0; }
+section.alt { background: rgba(18, 59, 99, 0.04); border-block: 1px solid var(--line); }
+.eyebrow { font-family: var(--font-body); font-weight: 500; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--wazemi-blue); margin-bottom: var(--spacing-sm); display: block; }
+
+/* En-tête */
+header.site { background: var(--wazemi-blue); color: #fff; position: sticky; top: 0; z-index: 10; }
+header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--spacing-md); min-height: 64px; flex-wrap: wrap; padding-block: var(--spacing-sm); }
+.logo { font-family: var(--font-heading); font-weight: 900; font-size: 1.25rem; color: #fff; text-decoration: none; }
+nav ul { list-style: none; display: flex; gap: var(--spacing-lg); margin: 0; padding: 0; flex-wrap: wrap; }
+nav a { color: #fff; text-decoration: none; font-weight: 500; font-size: 16px; }
+nav a:hover { text-decoration: underline; }
+
+/* Accueil */
+.hero { padding-block: clamp(var(--spacing-xxl), 10vw, 120px); }
+.hero p.lead { font-size: 1.125rem; color: var(--ink-soft); max-width: 58ch; }
+.actions { display: flex; gap: var(--spacing-md); flex-wrap: wrap; margin-top: var(--spacing-xl); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 24px; border-radius: var(--radius-button); font-family: var(--font-body); font-weight: 500; font-size: 16px; text-decoration: none; border: 1px solid var(--wazemi-blue); color: var(--wazemi-blue); background: transparent; }
+.btn.primary { background: var(--wazemi-blue); color: #fff; }
+.btn.primary:hover { background: #0d2c4b; }
+.btn.commercial { background: var(--wazemi-yellow); border-color: var(--wazemi-yellow); color: var(--wazemi-blue); }
+.btn.commercial:hover { background: #e9b531; }
+.btn:not(.primary):not(.commercial):hover { background: rgba(18, 59, 99, 0.06); }
+.hero-img { display: block; width: 100%; height: auto; border-radius: var(--radius-card); margin-top: var(--spacing-xl); aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* Étapes */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--spacing-lg); list-style: none; padding: 0; margin: var(--spacing-xl) 0 0; counter-reset: step; }
+.steps li { background: var(--wazemi-background); border: 1px solid var(--line); border-radius: var(--radius-card); padding: var(--spacing-lg); }
+.steps li::before { counter-increment: step; content: counter(step); display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--wazemi-blue); color: #fff; font-family: var(--font-heading); font-weight: 900; margin-bottom: var(--spacing-md); }
+.steps h3 { margin-bottom: var(--spacing-xs); }
+.steps p { color: var(--ink-soft); margin: 0; font-size: 16px; }
+
+/* Offre */
+.offer { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-lg); margin-top: var(--spacing-xl); align-items: start; }
+.card { background: var(--wazemi-background); border: 1px solid var(--line); border-radius: var(--radius-card); padding: var(--spacing-xl); }
+.card ul { padding-left: 1.1em; margin: 0; }
+.card li { margin-bottom: var(--spacing-sm); }
+
+/* Candidature */
+.note { font-size: 14px; color: var(--ink-soft); }
+form { display: grid; gap: var(--spacing-md); margin-top: var(--spacing-xl); }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--spacing-lg); margin-top: var(--spacing-xl); }
+.contact-grid div { border-left: 3px solid var(--wazemi-yellow); padding-left: var(--spacing-md); }
+.contact-grid strong { display: block; margin-bottom: var(--spacing-xs); font-family: var(--font-heading); font-weight: 700; color: var(--wazemi-blue); }
+
+footer.site { background: var(--wazemi-blue); color: #fff; padding-block: var(--spacing-xl); font-size: 14px; }
+footer.site a { color: #fff; }
+
+/* Ajouts du 08/12/2026 : tarifs, conditions, annonceurs, questions */
+.btn.whatsapp { background: var(--wazemi-green); border-color: var(--wazemi-green); color: #fff; }
+.btn.whatsapp:hover { background: #1f5d3e; }
+.prix { font-family: var(--font-heading); font-weight: 900; font-size: clamp(1.75rem, 4vw, 2.25rem); color: var(--wazemi-blue); margin: 0; }
+.prix small { font-family: var(--font-body); font-weight: 500; font-size: 16px; color: var(--ink-soft); }
+.card .detail { color: var(--ink-soft); font-size: 16px; margin: var(--spacing-sm) 0 var(--spacing-md); }
+.card.mise-en-avant { border: 2px solid var(--wazemi-yellow); }
+.badge { display: inline-block; background: var(--wazemi-yellow); color: var(--wazemi-ink); font-weight: 500; font-size: 14px; border-radius: 999px; padding: 2px 12px; margin-bottom: var(--spacing-sm); }
+.pieces { columns: 2 260px; padding-left: 1.1em; margin: var(--spacing-md) 0; }
+.pieces li { margin-bottom: var(--spacing-xs); break-inside: avoid; }
+.faq { margin-top: var(--spacing-xl); display: grid; gap: var(--spacing-sm); max-width: 820px; }
+.faq details { background: var(--wazemi-background); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 0 var(--spacing-lg); }
+.faq summary { cursor: pointer; min-height: 48px; display: flex; align-items: center; font-family: var(--font-heading); font-weight: 700; color: var(--wazemi-blue); font-size: 17px; padding-block: var(--spacing-sm); }
+.faq details[open] summary { border-bottom: 1px solid var(--line); margin-bottom: var(--spacing-md); }
+.faq details p { color: var(--ink-soft); }
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--spacing-lg); margin-top: var(--spacing-xl); list-style: none; padding: 0; }
+.points li { border-left: 3px solid var(--wazemi-yellow); padding-left: var(--spacing-md); }
+.points strong { display: block; font-family: var(--font-heading); font-weight: 700; color: var(--wazemi-blue); }
+.contact-grid a, .contact-grid span { display: inline-block; min-height: 44px; line-height: 44px; }
+footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--spacing-md); }
+footer.site p { margin: 0; }
+.legal h2 { margin-top: var(--spacing-xxl); }
+.legal ul { padding-left: 1.1em; max-width: 65ch; }
+.legal li { margin-bottom: var(--spacing-xs); }
+.legal dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--spacing-xs) var(--spacing-lg); max-width: 720px; }
+.legal dt { font-weight: 500; }
+.legal dd { margin: 0; }
+@media (max-width: 560px) { .legal dl { grid-template-columns: 1fr; } .legal dd { margin-bottom: var(--spacing-sm); } }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="./">Wazemi Mobility</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="./#offre">Offre</a></li>
+        <li><a href="./#candidature">Postuler</a></li>
+        <li><a href="./#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="legal">
+  <div class="wrap">
+    <h1>Mentions légales et protection des données</h1>
+    <p class="note">Mise à jour le 08/12/2026.</p>
+
+    <h2 id="mentions">Éditeur du site</h2>
+    <dl>
+      <dt>Nom commercial</dt><dd>Wazemi Mobility</dd>
+      <dt>Forme</dt><dd>Entreprise individuelle de M. Yannick Mario Akintola Owolabi Atchikpa</dd>
+      <dt>RCCM</dt><dd>RB/ABC/26 A 138610 du 23/03/2026, Registre du commerce de Cotonou</dd>
+      <dt>Siège</dt><dd>Îlot 85, parcelle Q, Fandji, Abomey-Calavi, Atlantique, Bénin</dd>
+      <dt>Activité</dt><dd>Location de véhicules, transport de personnes et de marchandises par tricycles, prestations logistiques, régie publicitaire sur supports mobiles</dd>
+      <dt>Contact</dt><dd><a href="mailto:info@wazemimobility.com">info@wazemimobility.com</a> · <a href="tel:+2290146404087">01&nbsp;46&nbsp;40&nbsp;40&nbsp;87</a></dd>
+      <dt>Directeur de la publication</dt><dd>Yannick Atchikpa</dd>
+    </dl>
+
+    <h2>Hébergement</h2>
+    <p>Le site est hébergé par GitHub Pages, service de GitHub, Inc. (San Francisco, États-Unis), <a href="https://github.com" rel="noopener">github.com</a>.</p>
+
+    <h2 id="confidentialite">Protection des données personnelles</h2>
+    <p>Wazemi Mobility traite des données personnelles dans le respect du Code du numérique de la République du Bénin (loi n° 2017-20, livre V sur la protection des données à caractère personnel). Le responsable du traitement est Wazemi Mobility, dont les coordonnées figurent ci-dessus.</p>
+
+    <h3>Visite du site</h3>
+    <p>Le site ne dépose aucun cookie, ne contient aucun outil de mesure d'audience et ne collecte aucune donnée. Les polices de caractères sont chargées depuis Google Fonts : votre navigateur communique alors votre adresse IP à Google.</p>
+
+    <h3>Candidature</h3>
+    <ul>
+      <li><strong>Données collectées</strong> : identité, coordonnées, expérience de conduite, informations sur votre garant, pièces du dossier (carte d'identité, permis, certificat de résidence, IFU, carte d'identité du garant) et échanges avec l'équipe, y compris sur WhatsApp.</li>
+      <li><strong>Finalité</strong> : étudier votre candidature puis, si elle est retenue, préparer et suivre votre contrat de location-vente.</li>
+      <li><strong>Outils</strong> : le formulaire est un formulaire Google ; les données sont conservées dans l'espace Google Workspace de Wazemi Mobility. Certains documents sont lus par des outils d'intelligence artificielle pour aider l'équipe à étudier le dossier, sans votre nom pour le classement des candidatures. La décision est toujours prise par une personne de l'équipe.</li>
+      <li><strong>Destinataires</strong> : l'équipe de Wazemi Mobility uniquement. Vos données ne sont ni vendues ni cédées.</li>
+      <li><strong>Durée de conservation</strong> : si votre candidature n'est pas retenue ou si vous y renoncez, vos données sont effacées 6 mois après cette décision. Si elle est retenue, elles sont conservées pendant la durée du contrat puis le temps imposé par la loi.</li>
+    </ul>
+
+    <h3>Annonceurs et contacts</h3>
+    <p>Les coordonnées que vous nous laissez (WhatsApp, e-mail, téléphone) servent uniquement à vous répondre. Vous pouvez à tout moment demander à ne plus être contacté.</p>
+
+    <h3>Vos droits</h3>
+    <p>Vous pouvez demander l'accès à vos données, leur correction ou leur suppression, et vous opposer à leur traitement, en écrivant à <a href="mailto:info@wazemimobility.com">info@wazemimobility.com</a>. Vous pouvez aussi saisir l'Autorité de protection des données personnelles du Bénin (APDP), <a href="https://apdp.bj" rel="noopener">apdp.bj</a>.</p>
+
+    <p><a class="btn" href="./">Retour à l'accueil</a></p>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>Wazemi Mobility · RCCM RB/ABC/26 A 138610 · Abomey-Calavi, Bénin</p>
+    <p><a href="mailto:info@wazemimobility.com">info@wazemimobility.com</a></p>
+  </div>
+</footer>
+</body>
+</html>

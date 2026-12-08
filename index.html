@@ -3,11 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wazemi Mobility · Location-vente de véhicules à Cotonou</title>
-<meta name="description" content="Wazemi Mobility : location-vente de véhicules pour chauffeurs et livreurs à Cotonou, Bénin.">
+<title>Wazemi Mobility · Location-vente de tricycles et de motos à Cotonou</title>
+<meta name="description" content="Location-vente de tricycles TVS et de motos de livraison à Cotonou : 25 000 F par semaine pour un tricycle, le véhicule est à vous en fin de contrat. Publicité sur nos tricycles pour les commerces.">
+<link rel="canonical" href="https://wazemimobility.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wazemi Mobility">
+<meta property="og:title" content="Wazemi Mobility · Location-vente de tricycles et de motos">
+<meta property="og:description" content="Roulez tout de suite, payez chaque semaine, et le véhicule est à vous en fin de contrat. Cotonou, Bénin.">
+<meta property="og:url" content="https://wazemimobility.com/">
+<meta property="og:image" content="https://wazemimobility.com/hero.jpg">
+<meta property="og:image:width" content="1254">
+<meta property="og:image:height" content="705">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#123B63">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@700;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Wazemi Mobility","url":"https://wazemimobility.com/","image":"https://wazemimobility.com/hero.jpg","telephone":"+229 01 46 40 40 87","email":"info@wazemimobility.com","description":"Location-vente de tricycles et de motos de livraison, publicité sur tricycles.","address":{"@type":"PostalAddress","addressLocality":"Abomey-Calavi","addressRegion":"Atlantique","addressCountry":"BJ"},"areaServed":["Cotonou","Abomey-Calavi"]}
+</script>
 <style>
 /* Charte Wazemi Mobility V2.0 : bleu institutionnel, jaune commercial, vert de validation, noir encre, blanc minéral ; Lato pour les titres, Roboto pour le texte */
 :root {
@@ -94,52 +109,109 @@ form { display: grid; gap: var(--spacing-md); margin-top: var(--spacing-xl); }
 
 footer.site { background: var(--wazemi-blue); color: #fff; padding-block: var(--spacing-xl); font-size: 14px; }
 footer.site a { color: #fff; }
+
+/* Ajouts du 08/12/2026 : tarifs, conditions, annonceurs, questions */
+.btn.whatsapp { background: var(--wazemi-green); border-color: var(--wazemi-green); color: #fff; }
+.btn.whatsapp:hover { background: #1f5d3e; }
+.prix { font-family: var(--font-heading); font-weight: 900; font-size: clamp(1.75rem, 4vw, 2.25rem); color: var(--wazemi-blue); margin: 0; }
+.prix small { font-family: var(--font-body); font-weight: 500; font-size: 16px; color: var(--ink-soft); }
+.card .detail { color: var(--ink-soft); font-size: 16px; margin: var(--spacing-sm) 0 var(--spacing-md); }
+.card.mise-en-avant { border: 2px solid var(--wazemi-yellow); }
+.badge { display: inline-block; background: var(--wazemi-yellow); color: var(--wazemi-ink); font-weight: 500; font-size: 14px; border-radius: 999px; padding: 2px 12px; margin-bottom: var(--spacing-sm); }
+.pieces { columns: 2 260px; padding-left: 1.1em; margin: var(--spacing-md) 0; }
+.pieces li { margin-bottom: var(--spacing-xs); break-inside: avoid; }
+.faq { margin-top: var(--spacing-xl); display: grid; gap: var(--spacing-sm); max-width: 820px; }
+.faq details { background: var(--wazemi-background); border: 1px solid var(--line); border-radius: var(--radius-card); padding: 0 var(--spacing-lg); }
+.faq summary { cursor: pointer; min-height: 48px; display: flex; align-items: center; font-family: var(--font-heading); font-weight: 700; color: var(--wazemi-blue); font-size: 17px; padding-block: var(--spacing-sm); }
+.faq details[open] summary { border-bottom: 1px solid var(--line); margin-bottom: var(--spacing-md); }
+.faq details p { color: var(--ink-soft); }
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--spacing-lg); margin-top: var(--spacing-xl); list-style: none; padding: 0; }
+.points li { border-left: 3px solid var(--wazemi-yellow); padding-left: var(--spacing-md); }
+.points strong { display: block; font-family: var(--font-heading); font-weight: 700; color: var(--wazemi-blue); }
+.contact-grid a, .contact-grid span { display: inline-block; min-height: 44px; line-height: 44px; }
+footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--spacing-md); }
+footer.site p { margin: 0; }
 </style>
 </head>
 <body>
-
 <header class="site">
   <div class="wrap">
     <a class="logo" href="#accueil">Wazemi Mobility</a>
     <nav aria-label="Navigation principale">
       <ul>
-        <li><a href="#fonctionnement">Fonctionnement</a></li>
         <li><a href="#offre">Offre</a></li>
-        <li><a href="#candidature">Candidature</a></li>
+        <li><a href="#candidature">Postuler</a></li>
+        <li><a href="#annonceurs">Annonceurs</a></li>
+        <li><a href="#questions">Questions</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </div>
 </header>
-
 <main>
-
 <section class="hero" id="accueil">
   <div class="wrap">
     <span class="eyebrow">Location-vente de véhicules · Cotonou, Bénin</span>
-    <h1>Votre véhicule, pour votre activité</h1>
-    <p class="lead">Wazemi Mobility met à disposition des véhicules pour les chauffeurs et les livreurs, à Cotonou. Vous roulez tout de suite et vous payez chaque semaine.</p>
+    <h1>Roulez aujourd'hui, le véhicule est à vous demain</h1>
+    <p class="lead">Wazemi Mobility confie des tricycles et des motos de livraison aux chauffeurs et aux livreurs de Cotonou en location-vente : vous travaillez tout de suite, vous payez chaque semaine, et à la fin du contrat le véhicule vous appartient.</p>
     <img class="hero-img" src="hero.jpg" width="1254" height="705" alt="Un tricycle vert et jaune Wazemi et une moto bleue">
     <div class="actions">
       <a class="btn commercial" href="#candidature">Postuler</a>
+      <a class="btn whatsapp" href="https://wa.me/2290146404087?text=Bonjour%20Wazemi%20Mobility%2C%20j%27ai%20une%20question%20sur%20la%20location-vente." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
       <a class="btn" href="#offre">Voir l'offre</a>
     </div>
   </div>
 </section>
-
-<section class="alt" id="fonctionnement">
+<section class="alt" id="offre">
+  <div class="wrap">
+    <span class="eyebrow">L'offre</span>
+    <h2>Deux véhicules, un principe : la location-vente</h2>
+    <p>Pas d'achat comptant. Vous réglez une échéance fixe, par Mobile Money, et chaque paiement vous rapproche de la propriété du véhicule.</p>
+    <div class="offer">
+      <div class="card mise-en-avant">
+        <span class="badge">Taxi</span>
+        <h3>Tricycle TVS</h3>
+        <p class="prix">25&nbsp;000&nbsp;F <small>par semaine</small></p>
+        <p class="detail">Pendant 104 semaines (2 ans), soit 2&nbsp;600&nbsp;000&nbsp;F au total. À la fin du contrat, le tricycle est à vous.</p>
+        <ul>
+          <li>Garantie du constructeur TVS de 6 mois</li>
+          <li>Pour le transport de personnes et de marchandises</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="badge">Livraison</span>
+        <h3>Moto de livraison</h3>
+        <p class="prix">2&nbsp;500&nbsp;F <small>par jour</small></p>
+        <p class="detail">6 jours sur 7, pendant 104 semaines (2 ans), soit 1&nbsp;560&nbsp;000&nbsp;F au total. À la fin du contrat, la moto est à vous.</p>
+        <ul>
+          <li>Pour les livreurs et les coursiers</li>
+          <li>Paiement chaque jour travaillé</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Avec chaque véhicule</h3>
+        <ul>
+          <li>Un gestionnaire qui vous accompagne sur le terrain</li>
+          <li>Le paiement par Mobile Money, sans vous déplacer</li>
+          <li>Une option de financement de smartphone, remboursée avec les échéances</li>
+          <li>Un contrat écrit, lu en entier avant la signature</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="fonctionnement">
   <div class="wrap">
     <span class="eyebrow">Fonctionnement</span>
     <h2>De la candidature à la remise du véhicule</h2>
-    <p>Le parcours est court et chaque étape est écrite avant de commencer.</p>
     <ol class="steps">
       <li>
         <h3>Candidature</h3>
-        <p>Vous remplissez le formulaire en ligne et fournissez les documents demandés, dont ceux de votre garant.</p>
+        <p>Vous remplissez le formulaire en ligne et fournissez les pièces demandées, dont celles de votre garant.</p>
       </li>
       <li>
         <h3>Étude du dossier</h3>
-        <p>Notre équipe examine votre dossier et vous répond sur WhatsApp.</p>
+        <p>Notre équipe examine votre dossier, vous appelle pour un court entretien et vous répond sur WhatsApp.</p>
       </li>
       <li>
         <h3>Signature du contrat</h3>
@@ -152,43 +224,84 @@ footer.site a { color: #fff; }
     </ol>
   </div>
 </section>
-
-<section id="offre">
-  <div class="wrap">
-    <span class="eyebrow">L'offre</span>
-    <h2>Des véhicules payés chaque semaine</h2>
-    <p>Vous ne payez pas un achat comptant. Vous réglez une échéance hebdomadaire.</p>
-    <div class="offer">
-      <div class="card">
-        <h3>Ce qui est inclus</h3>
-        <ul>
-          <li>Le véhicule, remis après signature du contrat</li>
-          <li>Une option de financement de smartphone, remboursée avec les échéances</li>
-          <li>Un accompagnement sur le terrain par un gestionnaire</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="alt" id="candidature">
   <div class="wrap">
     <span class="eyebrow">Candidature</span>
     <h2>Postuler</h2>
-    <p>Remplissez le formulaire. Un membre de l'équipe vous répond sur WhatsApp. Pour un dossier complet, il faut aussi les documents de votre garant.</p>
+    <p>Pour un dossier complet, préparez ces cinq pièces :</p>
+    <ul class="pieces">
+      <li>Votre carte d'identité (CIP ou CNI)</li>
+      <li>Votre permis de conduire</li>
+      <li>Votre certificat de résidence</li>
+      <li>Votre numéro IFU</li>
+      <li>La carte d'identité (CIP ou CNI) de votre garant</li>
+    </ul>
+    <p>Le formulaire vous demande aussi quelques informations sur votre expérience et sur votre garant. Un membre de l'équipe vous répond sur WhatsApp.</p>
     <div class="actions">
       <a class="btn commercial" href="https://forms.gle/pFXMznccB72MUJLd9" target="_blank" rel="noopener">Remplir le formulaire de candidature</a>
+      <a class="btn whatsapp" href="https://wa.me/2290146404087?text=Bonjour%20Wazemi%20Mobility%2C%20j%27ai%20une%20question%20sur%20la%20location-vente." target="_blank" rel="noopener">Poser une question sur WhatsApp</a>
     </div>
-    <p class="note">Le formulaire s'ouvre dans un nouvel onglet. Pour toute question, écrivez à recrutement@wazemimobility.com.</p>
+    <p class="note">Le formulaire s'ouvre dans un nouvel onglet. Vos données servent uniquement à l'étude de votre candidature : voir <a href="mentions.html#confidentialite">la protection de vos données</a>.</p>
   </div>
 </section>
-
+<section id="annonceurs">
+  <div class="wrap">
+    <span class="eyebrow">Annonceurs</span>
+    <h2>Faites rouler votre marque dans Cotonou</h2>
+    <p>Nos tricycles circulent chaque jour dans les quartiers de Cotonou et d'Abomey-Calavi. Votre publicité sur leur carrosserie est vue par les passants, les clients et les autres usagers de la route, tout au long de la journée.</p>
+    <ul class="points">
+      <li><strong>Des passages mesurés</strong>Grâce au suivi GPS de la flotte, nous vous montrons combien de fois nos tricycles passent près de votre commerce.</li>
+      <li><strong>Un aperçu avant de vous engager</strong>Nous pouvons vous préparer une courte vidéo qui montre votre publicité sur un tricycle.</li>
+      <li><strong>Pour tous les commerces</strong>Boutiques, restaurants, pharmacies, écoles, services : une visibilité locale, au plus près de vos clients.</li>
+    </ul>
+    <div class="actions">
+      <a class="btn whatsapp" href="https://wa.me/2290146404087?text=Bonjour%20Wazemi%20Mobility%2C%20je%20souhaite%20faire%20de%20la%20publicit%C3%A9%20sur%20vos%20tricycles." target="_blank" rel="noopener">Demander les détails sur WhatsApp</a>
+      <a class="btn" href="mailto:info@wazemimobility.com?subject=Publicit%C3%A9%20sur%20vos%20tricycles">Écrire par e-mail</a>
+    </div>
+  </div>
+</section>
+<section class="alt" id="questions">
+  <div class="wrap">
+    <span class="eyebrow">Questions fréquentes</span>
+    <h2>Ce qu'on nous demande souvent</h2>
+    <div class="faq">
+      <details>
+        <summary>Quand le véhicule m'appartient-il ?</summary>
+        <p>À la fin du contrat, une fois toutes les échéances payées : 104 semaines, soit 2 ans. Le contrat précise les étapes du transfert de propriété.</p>
+      </details>
+      <details>
+        <summary>Comment est-ce que je paie ?</summary>
+        <p>Par Mobile Money : chaque semaine pour un tricycle, chaque jour travaillé pour une moto de livraison. Chaque paiement est enregistré et rattaché à votre contrat.</p>
+      </details>
+      <details>
+        <summary>Que se passe-t-il si je paie en retard ?</summary>
+        <p>Prévenez votre gestionnaire dès que possible. Le contrat prévoit des pénalités de retard et, si le retard dure, l'immobilisation du véhicule. Tout cela est écrit dans le contrat, que vous lisez avant de signer.</p>
+      </details>
+      <details>
+        <summary>Et si le véhicule tombe en panne ?</summary>
+        <p>Signalez-le tout de suite à votre gestionnaire. Les tricycles TVS ont une garantie du constructeur de 6 mois ; le contrat précise qui prend en charge chaque réparation.</p>
+      </details>
+      <details>
+        <summary>Pourquoi faut-il un garant ?</summary>
+        <p>Le garant s'engage à vos côtés pendant la durée du contrat. Sa carte d'identité fait partie des cinq pièces du dossier.</p>
+      </details>
+      <details>
+        <summary>Combien de temps prend l'étude d'un dossier ?</summary>
+        <p>L'étude commence dès que votre dossier est complet. Un membre de l'équipe vous tient informé sur WhatsApp à chaque étape.</p>
+      </details>
+    </div>
+  </div>
+</section>
 <section id="contact">
   <div class="wrap">
     <span class="eyebrow">Contact</span>
-    <h2>Nous écrire</h2>
-    <p>Pour une question générale, écrivez-nous. Pour une candidature, utilisez l'adresse dédiée.</p>
+    <h2>Nous joindre</h2>
     <div class="contact-grid">
+      <div>
+        <strong>WhatsApp et téléphone</strong>
+        <a href="tel:+2290146404087">01&nbsp;46&nbsp;40&nbsp;40&nbsp;87</a><br>
+        <a href="https://wa.me/2290146404087?text=Bonjour%20Wazemi%20Mobility%2C%20j%27ai%20une%20question%20sur%20la%20location-vente." target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      </div>
       <div>
         <strong>Questions générales</strong>
         <a href="mailto:info@wazemimobility.com">info@wazemimobility.com</a>
@@ -198,25 +311,18 @@ footer.site a { color: #fff; }
         <a href="mailto:recrutement@wazemimobility.com">recrutement@wazemimobility.com</a>
       </div>
       <div>
-        <strong>Téléphone</strong>
-        <span>01 46 40 40 87</span>
-      </div>
-      <div>
         <strong>Adresse</strong>
-        <span>Cotonou, Bénin</span>
+        <span>Fandji, Abomey-Calavi, Bénin</span>
       </div>
     </div>
   </div>
 </section>
-
 </main>
-
 <footer class="site">
   <div class="wrap">
-    <p>Wazemi Mobility · Location-vente de véhicules · Cotonou, Bénin</p>
-    <p><a href="mailto:info@wazemimobility.com">info@wazemimobility.com</a></p>
+    <p>Wazemi Mobility · RCCM RB/ABC/26 A 138610 · Abomey-Calavi, Bénin</p>
+    <p><a href="mentions.html">Mentions légales et protection des données</a> · <a href="mailto:info@wazemimobility.com">info@wazemimobility.com</a></p>
   </div>
 </footer>
-
 </body>
 </html>
