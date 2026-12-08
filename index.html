@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wazemi Mobility · Location-vente de véhicules à Cotonou</title>
+<meta name="description" content="Wazemi Mobility : location-vente de véhicules pour chauffeurs et livreurs à Cotonou, Bénin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@700;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Charte Wazemi Mobility V2.0 : bleu institutionnel, jaune commercial, vert de validation, noir encre, blanc minéral ; Lato pour les titres, Roboto pour le texte */
+:root {
+  --wazemi-blue: #123B63;
+  --wazemi-yellow: #F5C542;
+  --wazemi-green: #28764F;
+  --wazemi-ink: #19232D;
+  --wazemi-background: #F7F8F5;
+
+  --font-heading: 'Lato', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+
+  --radius-button: 8px;
+  --radius-card: 12px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+
+  --line: rgba(25, 35, 45, 0.14);
+  --ink-soft: rgba(25, 35, 45, 0.82);
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--wazemi-background); color: var(--wazemi-ink); font-family: var(--font-body); font-weight: 400; font-size: 17px; line-height: 1.6; }
+h1, h2, h3 { font-family: var(--font-heading); line-height: 1.2; text-wrap: balance; margin: 0 0 var(--spacing-md); color: var(--wazemi-blue); }
+h1 { font-weight: 900; font-size: clamp(2rem, 4.5vw, 3rem); }
+h2 { font-weight: 900; font-size: clamp(1.625rem, 3vw, 2rem); }
+h3 { font-weight: 700; font-size: clamp(1.25rem, 2.4vw, 1.5rem); }
+p { margin: 0 0 var(--spacing-md); max-width: 65ch; }
+a { color: var(--wazemi-blue); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--wazemi-yellow); outline-offset: 2px; }
+.wrap { width: min(1080px, 100% - 32px); margin-inline: auto; }
+section { padding: clamp(var(--spacing-xxl), 8vw, 96px) 0; }
+section.alt { background: rgba(18, 59, 99, 0.04); border-block: 1px solid var(--line); }
+.eyebrow { font-family: var(--font-body); font-weight: 500; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--wazemi-blue); margin-bottom: var(--spacing-sm); display: block; }
+
+/* En-tête */
+header.site { background: var(--wazemi-blue); color: #fff; position: sticky; top: 0; z-index: 10; }
+header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--spacing-md); min-height: 64px; flex-wrap: wrap; padding-block: var(--spacing-sm); }
+.logo { font-family: var(--font-heading); font-weight: 900; font-size: 1.25rem; color: #fff; text-decoration: none; }
+nav ul { list-style: none; display: flex; gap: var(--spacing-lg); margin: 0; padding: 0; flex-wrap: wrap; }
+nav a { color: #fff; text-decoration: none; font-weight: 500; font-size: 16px; }
+nav a:hover { text-decoration: underline; }
+
+/* Accueil */
+.hero { padding-block: clamp(var(--spacing-xxl), 10vw, 120px); }
+.hero p.lead { font-size: 1.125rem; color: var(--ink-soft); max-width: 58ch; }
+.actions { display: flex; gap: var(--spacing-md); flex-wrap: wrap; margin-top: var(--spacing-xl); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 24px; border-radius: var(--radius-button); font-family: var(--font-body); font-weight: 500; font-size: 16px; text-decoration: none; border: 1px solid var(--wazemi-blue); color: var(--wazemi-blue); background: transparent; }
+.btn.primary { background: var(--wazemi-blue); color: #fff; }
+.btn.primary:hover { background: #0d2c4b; }
+.btn.commercial { background: var(--wazemi-yellow); border-color: var(--wazemi-yellow); color: var(--wazemi-blue); }
+.btn.commercial:hover { background: #e9b531; }
+.btn:not(.primary):not(.commercial):hover { background: rgba(18, 59, 99, 0.06); }
+.hero-img { display: block; width: 100%; height: auto; border-radius: var(--radius-card); margin-top: var(--spacing-xl); aspect-ratio: 16 / 9; object-fit: cover; }
+
+/* Étapes */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--spacing-lg); list-style: none; padding: 0; margin: var(--spacing-xl) 0 0; counter-reset: step; }
+.steps li { background: var(--wazemi-background); border: 1px solid var(--line); border-radius: var(--radius-card); padding: var(--spacing-lg); }
+.steps li::before { counter-increment: step; content: counter(step); display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--wazemi-blue); color: #fff; font-family: var(--font-heading); font-weight: 900; margin-bottom: var(--spacing-md); }
+.steps h3 { margin-bottom: var(--spacing-xs); }
+.steps p { color: var(--ink-soft); margin: 0; font-size: 16px; }
+
+/* Offre */
+.offer { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-lg); margin-top: var(--spacing-xl); align-items: start; }
+.card { background: var(--wazemi-background); border: 1px solid var(--line); border-radius: var(--radius-card); padding: var(--spacing-xl); }
+.card ul { padding-left: 1.1em; margin: 0; }
+.card li { margin-bottom: var(--spacing-sm); }
+
+/* Candidature */
+.note { font-size: 14px; color: var(--ink-soft); }
+form { display: grid; gap: var(--spacing-md); margin-top: var(--spacing-xl); }
+
+/* Contact */
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--spacing-lg); margin-top: var(--spacing-xl); }
+.contact-grid div { border-left: 3px solid var(--wazemi-yellow); padding-left: var(--spacing-md); }
+.contact-grid strong { display: block; margin-bottom: var(--spacing-xs); font-family: var(--font-heading); font-weight: 700; color: var(--wazemi-blue); }
+
+footer.site { background: var(--wazemi-blue); color: #fff; padding-block: var(--spacing-xl); font-size: 14px; }
+footer.site a { color: #fff; }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#accueil">Wazemi Mobility</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="#fonctionnement">Fonctionnement</a></li>
+        <li><a href="#offre">Offre</a></li>
+        <li><a href="#candidature">Candidature</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+  <div class="wrap">
+    <span class="eyebrow">Location-vente de véhicules · Cotonou, Bénin</span>
+    <h1>Votre véhicule, pour votre activité</h1>
+    <p class="lead">Wazemi Mobility met à disposition des véhicules pour les chauffeurs VTC et les livreurs, à Cotonou. Vous roulez tout de suite et vous payez chaque semaine.</p>
+    <img class="hero-img" src="hero.jpg" width="1254" height="705" alt="Un tricycle vert et jaune Wazemi et une moto bleue garés dans une rue de Cotonou">
+    <div class="actions">
+      <a class="btn commercial" href="#candidature">Postuler</a>
+      <a class="btn" href="#offre">Voir l'offre</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="fonctionnement">
+  <div class="wrap">
+    <span class="eyebrow">Fonctionnement</span>
+    <h2>De la candidature à la remise du véhicule</h2>
+    <p>Le parcours est court et chaque étape est écrite avant de commencer.</p>
+    <ol class="steps">
+      <li>
+        <h3>Candidature</h3>
+        <p>Vous remplissez le formulaire en ligne et fournissez les documents demandés, dont ceux de votre garant.</p>
+      </li>
+      <li>
+        <h3>Étude du dossier</h3>
+        <p>Notre équipe examine votre dossier et vous répond par e-mail.</p>
+      </li>
+      <li>
+        <h3>Signature du contrat</h3>
+        <p>Vous lisez l'intégralité du contrat avant de signer.</p>
+      </li>
+      <li>
+        <h3>Remise du véhicule</h3>
+        <p>Vous recevez le véhicule et vous commencez votre activité.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="offre">
+  <div class="wrap">
+    <span class="eyebrow">L'offre</span>
+    <h2>Des véhicules payés chaque semaine</h2>
+    <p>Vous ne payez pas un achat comptant. Vous réglez une échéance hebdomadaire.</p>
+    <div class="offer">
+      <div class="card">
+        <h3>Ce qui est inclus</h3>
+        <ul>
+          <li>Le véhicule, remis après signature du contrat</li>
+          <li>Une option de financement de smartphone, remboursée avec les échéances</li>
+          <li>Un accompagnement sur le terrain par un gestionnaire</li>
+          <li>Une possibilité d'évoluer vers un rôle de gestionnaire</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="candidature">
+  <div class="wrap">
+    <span class="eyebrow">Candidature</span>
+    <h2>Postuler</h2>
+    <p>Remplissez le formulaire. Un membre de l'équipe vous répond par e-mail. Pour un dossier complet, il faut aussi les documents de votre garant.</p>
+    <div class="actions">
+      <a class="btn commercial" href="https://forms.gle/pFXMznccB72MUJLd9" target="_blank" rel="noopener">Remplir le formulaire de candidature</a>
+    </div>
+    <p class="note">Le formulaire s'ouvre dans un nouvel onglet. Pour toute question, écrivez à recrutement@wazemimobility.com.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h2>Nous écrire</h2>
+    <p>Pour une question générale, écrivez-nous. Pour une candidature, utilisez l'adresse dédiée.</p>
+    <div class="contact-grid">
+      <div>
+        <strong>Questions générales</strong>
+        <a href="mailto:info@wazemimobility.com">info@wazemimobility.com</a>
+      </div>
+      <div>
+        <strong>Recrutement</strong>
+        <a href="mailto:recrutement@wazemimobility.com">recrutement@wazemimobility.com</a>
+      </div>
+      <div>
+        <strong>Téléphone</strong>
+        <span>01 46 40 40 87</span>
+      </div>
+      <div>
+        <strong>Adresse</strong>
+        <span>Cotonou, Bénin</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Wazemi Mobility · Location-vente de véhicules · Cotonou, Bénin</p>
+    <p><a href="mailto:info@wazemimobility.com">info@wazemimobility.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
