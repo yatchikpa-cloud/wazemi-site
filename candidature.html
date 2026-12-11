@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postuler · Wazemi Mobility</title>
+<meta name="description" content="Formulaire de candidature pour la location-vente d'un tricycle ou d'une moto de livraison avec Wazemi Mobility.">
+<link rel="canonical" href="https://wazemimobility.com/candidature.html">
+<meta name="theme-color" content="#123B63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@700;900&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Charte Wazemi Mobility V2.0, comme index.html */
+:root { --blue:#123B63; --yellow:#F5C542; --green:#28764F; --ink:#19232D; --bg:#F7F8F5; --line:rgba(25,35,45,.18); --soft:rgba(25,35,45,.82); --red:#a32121; color-scheme:light; }
+*, *::before, *::after { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:'Roboto',sans-serif; font-size:17px; line-height:1.55; }
+h1, h2, h3 { font-family:'Lato',sans-serif; color:var(--blue); line-height:1.2; margin:0 0 12px; }
+h1 { font-weight:900; font-size:1.8rem; } h2 { font-weight:900; font-size:1.35rem; } h3 { font-size:1.1rem; }
+a { color:var(--blue); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline:3px solid var(--yellow); outline-offset:2px; }
+header { background:var(--blue); color:#fff; }
+header .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; min-height:60px; }
+header a { color:#fff; text-decoration:none; padding:10px 0; }
+.logo { font-family:'Lato',sans-serif; font-weight:900; font-size:1.2rem; }
+.wrap { width:min(720px, 100% - 32px); margin-inline:auto; }
+main { padding:24px 0 48px; }
+.etape { font-size:14px; font-weight:500; color:var(--blue); text-transform:uppercase; letter-spacing:.06em; }
+.barre { height:6px; background:var(--line); border-radius:99px; margin:6px 0 20px; overflow:hidden; }
+.barre div { height:100%; background:var(--blue); width:0; transition:width .2s; }
+.q { margin:0 0 20px; border:0; padding:0; min-width:0; }
+.q > .titre { display:block; font-weight:500; margin-bottom:6px; padding:0; }
+.q .opt { font-weight:400; color:var(--soft); font-size:14px; }
+input[type=text], input[type=email], input[type=tel], textarea { width:100%; font:inherit; min-height:48px; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); }
+textarea { min-height:96px; }
+.choix { display:grid; gap:8px; }
+.choix label { display:flex; align-items:flex-start; gap:12px; background:#fff; border:1px solid var(--line); border-radius:8px; padding:12px; min-height:48px; cursor:pointer; }
+.choix label:has(input:checked) { border-color:var(--blue); box-shadow:inset 0 0 0 1px var(--blue); }
+.choix input { width:22px; height:22px; margin:1px 0 0; flex:none; accent-color:var(--blue); }
+.autre-texte { margin-top:2px; }
+.date { position:relative; } .date input[type=text] { padding-right:56px; }
+.date .cal { position:absolute; right:4px; top:4px; width:44px; height:40px; display:grid; place-items:center; font-size:20px; }
+.date .cal input { position:absolute; inset:0; opacity:0; width:100%; height:100%; cursor:pointer; }
+.aide { font-size:15px; color:var(--soft); white-space:pre-line; margin:0 0 16px; }
+.erreur { color:var(--red); font-size:15px; font-weight:500; margin:6px 0 0; }
+.erreur::before { content:"⚠ "; }
+.q.en-erreur input[type=text], .q.en-erreur input[type=email], .q.en-erreur input[type=tel], .q.en-erreur textarea, .q.en-erreur .choix label { border-color:var(--red); }
+.actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:24px; }
+.btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:10px 22px; border-radius:8px; border:1px solid var(--blue); background:transparent; color:var(--blue); font:500 16px 'Roboto',sans-serif; text-decoration:none; cursor:pointer; }
+.btn.primary { background:var(--blue); color:#fff; }
+.btn.vert { background:var(--green); border-color:var(--green); color:#fff; }
+.btn:disabled { opacity:.6; cursor:wait; }
+.lien { background:none; border:0; padding:10px 0; font:inherit; font-size:15px; color:var(--blue); text-decoration:underline; cursor:pointer; min-height:44px; }
+.bandeau { border:1px solid; border-radius:8px; padding:12px 16px; margin:0 0 16px; }
+.bandeau.info { background:#eef3f8; border-color:var(--blue); }
+.bandeau.ok { background:#e8f3ec; border-color:var(--green); }
+.bandeau.ko { background:#fbeaea; border-color:var(--red); }
+.piege { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
+footer { background:var(--blue); color:#fff; padding:20px 0; font-size:14px; } footer a { color:#fff; }
+[hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="./">Wazemi Mobility</a><a href="./#candidature">← Retour au site</a></div></header>
+
+<main class="wrap">
+  <h1>Postuler</h1>
+  <p id="intro">Comptez 10 à 15 minutes. Tant que vous n'avez pas envoyé, vos réponses restent sur ce téléphone : vous pouvez fermer la page et reprendre plus tard.</p>
+  <noscript><p class="bandeau ko">Ce formulaire a besoin de JavaScript. <a href="https://forms.gle/pFXMznccB72MUJLd9">Utilisez le formulaire Google</a>.</p></noscript>
+  <div id="bandeau" class="bandeau info" role="status" aria-live="polite">Chargement du formulaire…</div>
+
+  <form id="formulaire" novalidate hidden>
+    <div class="etape" id="etape"></div>
+    <div class="barre"><div id="progres"></div></div>
+    <h2 id="titre-etape" tabindex="-1"></h2>
+    <div id="questions"></div>
+    <div class="piege" aria-hidden="true"><label>Ne pas remplir<input type="text" name="site" id="site" tabindex="-1" autocomplete="off"></label></div>
+    <div class="actions">
+      <button type="button" class="btn" id="precedent">Précédent</button>
+      <button type="submit" class="btn primary" id="suivant">Continuer</button>
+    </div>
+    <p><button type="button" class="lien" id="effacer">Effacer ma saisie</button>
+       <span id="effacer-confirmer" hidden>Toutes vos réponses seront effacées de ce téléphone. <button type="button" class="lien" id="effacer-oui">Effacer</button> · <button type="button" class="lien" id="effacer-non">Garder</button></span></p>
+  </form>
+
+  <section id="fin" hidden>
+    <div class="bandeau ok" role="status"><strong>Votre candidature est bien reçue.</strong><span id="reference"></span></div>
+    <h2>Dernière étape : envoyez vos documents</h2>
+    <p>Candidat : pièce d'identité (CIP ou CNI), permis de conduire, certificat de résidence, copie IFU.<br>Garant : pièce d'identité (CIP ou CNI).</p>
+    <div class="actions">
+      <a class="btn vert" id="wa" target="_blank" rel="noopener">Envoyer par WhatsApp</a>
+      <a class="btn" id="mail">Envoyer par e-mail</a>
+    </div>
+    <p style="margin-top:16px">Notre équipe vous répond sur WhatsApp.</p>
+  </section>
+
+  <p style="margin-top:32px;font-size:15px">Un problème avec cette page ? <a href="https://forms.gle/pFXMznccB72MUJLd9" target="_blank" rel="noopener">Remplir le formulaire Google</a>. Vos données : <a href="mentions.html">protection des données</a>.</p>
+</main>
+
+<footer><div class="wrap">Wazemi Mobility · <a href="mentions.html">Mentions légales</a></div></footer>
+
+<script>
+'use strict';
+(function () {
+  // Adresse publiée du projet Candidatures. « ?essai=… » ne sert qu'aux essais sur un ordinateur.
+  var API = 'https://script.google.com/macros/s/AKfycbxmm59rOgdrjkBEz730PBLH0Qb0BwYm_UDEaWaKxDyFynl2KVmTmAWkguoWpB3PYk2e/exec';
+  if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') API = new URLSearchParams(location.search).get('essai') || API;
+  var CLE_SAISIE = 'wazemi_candidature', CLE_DEF = 'wazemi_formulaire';
+
+  var $ = function (id) { return document.getElementById(id); };
+  var def = [], etapes = [], etape = 0, saisie = { reponses: {}, envoi: '' }, envoiEnCours = false;
+
+  function el(nom, attrs, texte) {
+    var e = document.createElement(nom);
+    for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+    if (texte !== undefined) e.textContent = texte;
+    return e;
+  }
+  function norm(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+  function bandeau(type, texte) {
+    var b = $('bandeau'); b.hidden = !texte; if (!texte) return;
+    b.className = 'bandeau ' + type; b.textContent = texte;
+    if (type === 'ko') b.scrollIntoView({ block: 'center' });
+  }
+  function lire(cle) { try { return JSON.parse(localStorage.getItem(cle)); } catch (e) { return null; } }
+  function garder(cle, v) { try { localStorage.setItem(cle, JSON.stringify(v)); } catch (e) { /* mémoire pleine ou interdite : la saisie reste dans la page */ } }
+  function nouvelEnvoi() { var a = new Uint8Array(16); crypto.getRandomValues(a); return Array.from(a, function (x) { return ('0' + x.toString(16)).slice(-2); }).join(''); }
+
+  var qVehicule = function () { return def.find(function (q) { return norm(q.q).indexOf('quel vehicule souhaitez-vous') === 0; }); };
+  function parcours() { var q = qVehicule(), v = q && saisie.reponses[q.id]; return !v ? '' : norm(v).indexOf('moto') >= 0 ? 'moto' : 'tricycle'; }
+
+  // Étapes : identité jusqu'au véhicule, conditions communes, questions du véhicule choisi, fin.
+  function construireEtapes() {
+    var v = def.indexOf(qVehicule());
+    var specifiques = def.map(function (q, i) { return q.parcours !== 'tous' ? i : -1; }).filter(function (i) { return i >= 0; });
+    var debut = specifiques.length ? specifiques[0] : def.length, fin = specifiques.length ? specifiques[specifiques.length - 1] : def.length;
+    var p = parcours();
+    etapes = [
+      { titre: 'Vous', q: def.slice(0, v + 1) },
+      { titre: 'Conditions et garant', q: def.slice(v + 1, debut) },
+      { titre: p === 'moto' ? 'Votre activité à moto' : 'Votre activité en tricycle', q: def.filter(function (q) { return q.parcours === p; }) },
+      { titre: 'Pour finir', q: def.slice(fin + 1) }
+    ];
+  }
+
+  function memoriser(q, valeur) {
+    if (valeur === '' || valeur === false || valeur === undefined) delete saisie.reponses[q.id]; else saisie.reponses[q.id] = valeur;
+    garder(CLE_SAISIE, saisie);
+  }
+
+  function champ(q, n) {
+    var id = 'c' + n, v = saisie.reponses[q.id];
+    if (q.type === 'titre') {
+      var t = el('div'); t.append(el('h3', null, q.q)); if (q.aide) t.append(el('p', { class: 'aide' }, q.aide)); return t;
+    }
+    var groupe = q.type === 'choix' || q.type === 'case';
+    var bloc = el(groupe ? 'fieldset' : 'div', { class: 'q' }); bloc.dataset.id = q.id;
+    var titre = el(groupe ? 'legend' : 'label', { class: 'titre' }, q.q); if (!groupe) titre.setAttribute('for', id);
+    if (!q.requis && q.regle !== 'confirmation') titre.append(el('span', { class: 'opt' }, ' (facultatif)'));
+    bloc.append(titre);
+    if (q.aide) bloc.append(el('p', { class: 'aide' }, q.aide));
+
+    if (q.type === 'choix') {
+      var zone = el('div', { class: 'choix' }), autreTexte = null, autreRadio = null;
+      var options = q.choix.slice(); if (q.autre) options.push(null);
+      options.forEach(function (c) {
+        var lab = el('label'), r = el('input', { type: 'radio', name: id });
+        if (c === null) {
+          autreRadio = r; autreTexte = el('input', { type: 'text', maxlength: '100', class: 'autre-texte', 'aria-label': 'Précisez' });
+          if (v !== undefined && q.choix.indexOf(v) < 0) { r.checked = true; autreTexte.value = v; }
+          autreTexte.hidden = !r.checked;
+          r.onchange = function () { autreTexte.hidden = false; memoriser(q, autreTexte.value.trim()); autreTexte.focus(); };
+          autreTexte.oninput = function () { memoriser(q, autreTexte.value.trim()); };
+          lab.append(r, el('span', null, 'Autre'));
+        } else {
+          r.value = c; r.checked = v === c;
+          r.onchange = function () { memoriser(q, c); if (autreTexte) autreTexte.hidden = true; };
+          if (!q.requis) r.onclick = function () { if (r.dataset.coche === '1') { r.checked = false; r.dataset.coche = ''; memoriser(q, ''); } else { zone.querySelectorAll('input').forEach(function (x) { x.dataset.coche = ''; }); r.dataset.coche = '1'; } };
+          if (r.checked) r.dataset.coche = '1';
+          lab.append(r, el('span', null, c));
+        }
+        zone.append(lab);
+      });
+      bloc.append(zone); if (autreTexte) bloc.append(autreTexte);
+    } else if (q.type === 'case') {
+      var z = el('div', { class: 'choix' }), l = el('label'), k = el('input', { type: 'checkbox' });
+      k.checked = v === true; k.onchange = function () { memoriser(q, k.checked); };
+      l.append(k, el('span', null, q.choix[0] || 'Oui')); z.append(l); bloc.append(z);
+    } else {
+      var attrs = { id: id, type: 'text', maxlength: '300' };
+      if (q.regle === 'email' || q.regle === 'confirmation') { attrs.type = 'email'; attrs.autocomplete = 'email'; attrs.maxlength = '150'; }
+      else if (q.regle === 'telephone') { attrs.type = 'tel'; attrs.inputmode = 'tel'; attrs.placeholder = '01 97 00 00 00'; attrs.maxlength = '20'; }
+      else if (q.regle === 'montant' || q.regle === 'enfants') { attrs.inputmode = 'numeric'; attrs.maxlength = '12'; }
+      else if (q.regle === 'naissance') { attrs.inputmode = 'numeric'; attrs.placeholder = 'jj/mm/aaaa'; attrs.maxlength = '10'; }
+      var saisieEl = q.type === 'paragraphe' ? el('textarea', { id: id, maxlength: '1000' }) : el('input', attrs);
+      saisieEl.value = v || '';
+      saisieEl.oninput = function () {
+        if (q.regle === 'naissance' && !(saisieEl.dataset.long > saisieEl.value.length)) {   // les « / » se posent seuls
+          var c = saisieEl.value.replace(/\D/g, '').slice(0, 8);
+          saisieEl.value = c.replace(/^(\d{2})(\d)/, '$1/$2').replace(/^(\d{2})\/(\d{2})(\d)/, '$1/$2/$3');
+        }
+        saisieEl.dataset.long = saisieEl.value.length;
+        memoriser(q, saisieEl.value);
+      };
+      if (q.regle === 'naissance') {
+        var boite = el('div', { class: 'date' }), cal = el('span', { class: 'cal' }, '📅');
+        var natif = el('input', { type: 'date', 'aria-label': 'Choisir la date dans un calendrier' });
+        natif.onchange = function () { var p = natif.value.split('-'); if (p.length === 3) { saisieEl.value = p[2] + '/' + p[1] + '/' + p[0]; memoriser(q, saisieEl.value); } };
+        cal.append(natif); boite.append(saisieEl, cal); bloc.append(boite);
+      } else bloc.append(saisieEl);
+    }
+    return bloc;
+  }
+
+  function afficher(focus) {
+    construireEtapes();
+    var e = etapes[etape];
+    $('etape').textContent = 'Étape ' + (etape + 1) + ' sur ' + etapes.length;
+    $('progres').style.width = ((etape + 1) / etapes.length * 100) + '%';
+    $('titre-etape').textContent = e.titre;
+    var zone = $('questions'); zone.replaceChildren();
+    e.q.forEach(function (q, i) { zone.append(champ(q, etape + '-' + i)); });
+    $('precedent').hidden = etape === 0;
+    $('suivant').textContent = etape === etapes.length - 1 ? 'Envoyer ma candidature' : 'Continuer';
+    if (focus) { $('titre-etape').focus(); window.scrollTo(0, 0); }
+  }
+
+  // Mêmes règles que le serveur, qui les revérifie de toute façon.
+  function controler(q) {
+    if (q.type === 'titre') return '';
+    var v = saisie.reponses[q.id];
+    var vide = v === undefined || String(v).trim() === '';
+    if (vide) return q.requis || q.regle === 'confirmation' ? 'Réponse obligatoire.' : '';
+    var s = String(v).trim();
+    if (q.regle === 'email' && !/^[a-z0-9][a-z0-9._%+-]*@[a-z0-9.-]+\.[a-z]{2,}$/i.test(s)) return 'Adresse e-mail non reconnue.';
+    if (q.regle === 'confirmation') {
+      var m = def.find(function (x) { return x.regle === 'email'; });
+      if (s.toLowerCase() !== String(saisie.reponses[m && m.id] || '').trim().toLowerCase()) return 'Les deux adresses e-mail sont différentes.';
+    }
+    if (q.regle === 'telephone') {
+      var d = s.replace(/\D/g, '');
+      if (d.length === 13 && d.indexOf('229') === 0) d = d.slice(3);
+      if (d.length === 11 && d.indexOf('229') === 0) d = '01' + d.slice(3);
+      if (d.length === 8) d = '01' + d;
+      if (d.length !== 10 || d.indexOf('01') !== 0) return 'Numéro béninois à 10 chiffres attendu (exemple : 01 97 00 00 00).';
+    }
+    if (q.regle === 'naissance') {
+      var r = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(s), dt = r && new Date(+r[3], +r[2] - 1, +r[1]);
+      var age = dt ? (Date.now() - dt.getTime()) / 31557600000 : 0;
+      if (!dt || dt.getDate() !== +r[1] || dt.getMonth() !== +r[2] - 1 || age < 16 || age > 80) return 'Date attendue au format jj/mm/aaaa (âge entre 16 et 80 ans).';
+    }
+    if ((q.regle === 'montant' || q.regle === 'enfants') && !/^\d{1,8}$/.test(s.replace(/[\s.]/g, '').replace(/F(CFA)?$/i, ''))) return 'Écrivez un nombre, sans lettres.';
+    return '';
+  }
+
+  function marquer(erreurs) {
+    $('questions').querySelectorAll('.q').forEach(function (bloc) {
+      bloc.classList.remove('en-erreur'); var a = bloc.querySelector('.erreur'); if (a) a.remove();
+      var e = erreurs.find(function (x) { return x.id === bloc.dataset.id; });
+      if (e) { bloc.classList.add('en-erreur'); bloc.append(el('p', { class: 'erreur', role: 'alert' }, e.message)); }
+    });
+    var premier = $('questions').querySelector('.en-erreur');
+    if (premier) { premier.scrollIntoView({ block: 'center' }); var c = premier.querySelector('input, textarea'); if (c) c.focus({ preventScroll: true }); }
+  }
+  function erreursDe(i) {
+    return etapes[i].q.map(function (q) { return { id: q.id, message: controler(q) }; }).filter(function (e) { return e.message; });
+  }
+
+  function envoyer() {
+    for (var i = 0; i < etapes.length; i++) {
+      var err = erreursDe(i);
+      if (err.length) { etape = i; afficher(false); marquer(err); bandeau('ko', 'Certaines réponses sont à corriger. Rien n\'a été envoyé.'); return; }
+    }
+    var p = parcours(), reponses = {};
+    def.forEach(function (q) { if (q.type !== 'titre' && (q.parcours === 'tous' || q.parcours === p) && saisie.reponses[q.id] !== undefined) reponses[q.id] = saisie.reponses[q.id]; });
+    if (!saisie.envoi) { saisie.envoi = nouvelEnvoi(); garder(CLE_SAISIE, saisie); }
+
+    envoiEnCours = true; $('suivant').disabled = true; $('precedent').disabled = true;
+    bandeau('info', 'Envoi en cours… Gardez la page ouverte, cela peut prendre une minute.');
+    var arret = new AbortController(), minuteur = setTimeout(function () { arret.abort(); }, 90000);
+    // Texte simple : le navigateur envoie la demande directement au serveur Google.
+    fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, signal: arret.signal,
+      body: JSON.stringify({ action: 'candidature', envoi: saisie.envoi, site: $('site').value, reponses: reponses }) })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function (r) {
+        if (r.ok) { terminer(r.reference); return; }
+        if (r.erreurs && r.erreurs.length) {
+          var i = etapes.findIndex(function (e) { return e.q.some(function (q) { return r.erreurs.some(function (x) { return x.id === q.id; }); }); });
+          if (i < 0) { try { localStorage.removeItem(CLE_DEF); } catch (e) { /* rien */ } bandeau('ko', 'Le formulaire a été mis à jour. Rechargez la page : vos réponses sont gardées. Rien n\'a été enregistré.'); return; }
+          etape = i; afficher(false); marquer(r.erreurs);
+        }
+        bandeau('ko', r.message || 'L\'envoi n\'a pas abouti.');
+      })
+      .catch(function () {
+        bandeau('ko', 'Nous n\'avons pas reçu de confirmation. Vérifiez votre connexion, puis appuyez de nouveau sur « Envoyer » : votre candidature ne sera pas enregistrée deux fois. Vos réponses sont gardées.');
+      })
+      .then(function () { clearTimeout(minuteur); envoiEnCours = false; $('suivant').disabled = false; $('precedent').disabled = false; });
+  }
+
+  function terminer(reference) {
+    var val = function (debut) { var q = def.find(function (x) { return norm(x.q).indexOf(debut) === 0; }); return (q && saisie.reponses[q.id]) || ''; };
+    var nom = (val('prenom') + ' ' + val('nom')).trim();
+    var texte = 'Bonjour Wazemi Mobility, voici les documents de ma candidature' + (reference ? ' ' + reference : '') + (nom ? ' (' + nom + ')' : '') + '.';
+    $('wa').href = 'https://wa.me/2290146404087?text=' + encodeURIComponent(texte);
+    $('mail').href = 'mailto:recrutement@wazemimobility.com?subject=' + encodeURIComponent('Documents de candidature ' + (reference || nom)) + '&body=' + encodeURIComponent(texte);
+    $('reference').textContent = reference ? ' Votre référence : ' + reference + '. Notez-la.' : '';
+    try { localStorage.removeItem(CLE_SAISIE); } catch (e) { /* rien */ }
+    saisie = { reponses: {}, envoi: '' };
+    $('formulaire').hidden = true; $('intro').hidden = true; bandeau('', ''); $('fin').hidden = false; window.scrollTo(0, 0);
+  }
+
+  $('formulaire').onsubmit = function (ev) {
+    ev.preventDefault();
+    if (envoiEnCours) return;
+    bandeau('', '');
+    var err = erreursDe(etape);
+    if (err.length) { marquer(err); return; }
+    if (etape < etapes.length - 1) { etape++; afficher(true); } else envoyer();
+  };
+  $('precedent').onclick = function () { bandeau('', ''); if (etape > 0) { etape--; afficher(true); } };
+  $('effacer').onclick = function () { $('effacer-confirmer').hidden = false; $('effacer').hidden = true; };
+  $('effacer-non').onclick = function () { $('effacer-confirmer').hidden = true; $('effacer').hidden = false; };
+  $('effacer-oui').onclick = function () {
+    try { localStorage.removeItem(CLE_SAISIE); } catch (e) { /* rien */ }
+    saisie = { reponses: {}, envoi: '' }; etape = 0; $('effacer-non').onclick(); afficher(true); bandeau('ok', 'Votre saisie a été effacée de ce téléphone.');
+  };
+
+  function demarrer(questions) {
+    def = questions;
+    var s = lire(CLE_SAISIE); if (s && s.reponses) saisie = s;
+    bandeau('', ''); $('formulaire').hidden = false; etape = 0; afficher(false);
+  }
+
+  // La dernière définition connue s'affiche tout de suite ; elle est rafraîchie en arrière-plan pour la prochaine fois.
+  var connue = lire(CLE_DEF), affiche = false;
+  if (Array.isArray(connue) && connue.length) { demarrer(connue); affiche = true; }
+  fetch(API + (API.indexOf('?') < 0 ? '?' : '&') + 'formulaire=1')
+    .then(function (r) { return r.json(); })
+    .then(function (r) {
+      if (!r.ok || !r.questions || !r.questions.length) throw new Error();
+      garder(CLE_DEF, r.questions);
+      if (!affiche) demarrer(r.questions);
+      else if (JSON.stringify(r.questions) !== JSON.stringify(def)) { def = r.questions; if (!envoiEnCours && $('fin').hidden) afficher(false); }
+    })
+    .catch(function () {
+      if (!affiche) bandeau('ko', 'Le formulaire n\'a pas pu être chargé. Vérifiez votre connexion et rechargez la page, ou utilisez le formulaire Google ci-dessous.');
+    });
+})();
+</script>
+</body>
+</html>
