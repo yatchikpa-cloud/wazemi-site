@@ -64,6 +64,8 @@ textarea { min-height:96px; }
 .bandeau.info { background:#eef3f8; border-color:var(--blue); }
 .bandeau.ok { background:#e8f3ec; border-color:var(--green); }
 .bandeau.ko { background:#fbeaea; border-color:var(--red); }
+.affiche { display:block; width:100%; max-width:480px; height:auto; border-radius:12px; margin:0 0 20px; }
+.tarifs { padding-left:1.1em; margin:0 0 16px; } .tarifs li { margin-bottom:4px; }
 .piege { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
 footer { background:var(--blue); color:#fff; padding:20px 0; font-size:14px; } footer a { color:#fff; }
 [hidden] { display:none !important; }
@@ -73,8 +75,17 @@ footer { background:var(--blue); color:#fff; padding:20px 0; font-size:14px; } f
 <header><div class="wrap"><a class="logo" href="./">Wazemi Mobility</a><a href="./#candidature">← Retour au site</a></div></header>
 
 <main class="wrap">
-  <h1>Postuler</h1>
-  <p id="intro">Comptez 10 à 15 minutes. Tant que vous n'avez pas envoyé, vos réponses restent sur ce téléphone : vous pouvez fermer la page et reprendre plus tard.</p>
+  <div id="intro">
+    <img class="affiche" src="apercu-candidature.jpg" width="681" height="626" alt="Taxi ou livreur indépendant : propriétaire de votre véhicule en 24 mois">
+    <h1>Postuler</h1>
+    <p>Wazemi Mobility vous confie un tricycle ou une moto de livraison en location-vente : vous travaillez tout de suite, vous payez chaque semaine, et au bout de 104 semaines (2 ans) le véhicule est à vous.</p>
+    <ul class="tarifs">
+      <li><strong>Tricycle</strong> : 25&nbsp;000&nbsp;F par semaine</li>
+      <li><strong>Moto de livraison</strong> : 15&nbsp;000&nbsp;F par semaine</li>
+    </ul>
+    <p>À préparer : votre carte d'identité (CIP ou CNI), votre permis, votre certificat de résidence, votre IFU et la carte d'identité de votre garant. Vous les enverrez après le formulaire.</p>
+    <p>Comptez 10 à 15 minutes. Tant que vous n'avez pas envoyé, vos réponses restent sur ce téléphone : vous pouvez fermer la page et reprendre plus tard.</p>
+  </div>
   <noscript><p class="bandeau ko">Ce formulaire a besoin de JavaScript. <a href="https://forms.gle/pFXMznccB72MUJLd9">Utilisez le formulaire Google</a>.</p></noscript>
   <div id="bandeau" class="bandeau info" role="status" aria-live="polite">Chargement du formulaire…</div>
 
@@ -223,6 +234,7 @@ footer { background:var(--blue); color:#fff; padding:20px 0; font-size:14px; } f
 
   function afficher(focus) {
     construireEtapes();
+    $('intro').hidden = etape > 0;   // présentation à la première étape seulement
     var e = etapes[etape];
     $('etape').textContent = 'Étape ' + (etape + 1) + ' sur ' + etapes.length;
     $('progres').style.width = ((etape + 1) / etapes.length * 100) + '%';
