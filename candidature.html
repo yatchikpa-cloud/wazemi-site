@@ -71,7 +71,8 @@ footer { background:var(--blue); color:#fff; padding:20px 0; font-size:14px; } f
 .suivre { margin-top:28px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; }
 .suivre .actions { margin-top:12px; } .suivre .astuce { font-size:14px; color:var(--soft); margin:12px 0 0; }
 .reseaux { display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:8px; margin:-12px 0 12px; font-size:15px; color:var(--soft); }
-.reseaux a { display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border:1px solid var(--line); border-radius:99px; background:#fff; font-weight:500; text-decoration:none; }
+.reseau { display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:12px; }
+.reseau svg { width:36px; height:36px; display:block; }
 [hidden] { display:none !important; }
 </style>
 </head>
@@ -81,8 +82,8 @@ footer { background:var(--blue); color:#fff; padding:20px 0; font-size:14px; } f
 <main class="wrap">
   <div id="intro">
     <p class="reseaux"><span>Suivez-nous</span>
-      <a href="https://www.facebook.com/profile.php?id=61594298936424" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/wazemi.mobility" target="_blank" rel="noopener">Instagram</a>
+      <a class="reseau" href="https://www.instagram.com/wazemi.mobility" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".25" stop-color="#FA7E1E"/><stop offset=".5" stop-color="#D62976"/><stop offset=".75" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect width="24" height="24" rx="6" fill="url(#ig1)"/><g fill="none" stroke="#fff" stroke-width="1.8"><rect x="4.6" y="4.6" width="14.8" height="14.8" rx="4.4"/><circle cx="12" cy="12" r="3.6"/></g><circle cx="16.4" cy="7.6" r="1.2" fill="#fff"/></svg></a>
+      <a class="reseau" href="https://www.facebook.com/profile.php?id=61594298936424" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M13.6 23.9v-8.4h2.8l.5-3.5h-3.3V9.8c0-1 .5-1.9 2-1.9h1.5V5c-.9-.15-1.800-.23-2.7-.23-2.7 0-4.400 1.65-4.400 4.600V12H7.100v3.500H10v8.4a12 12 0 0 0 3.600 0z"/></svg></a>
     </p>
     <img class="affiche" src="apercu-candidature.jpg" width="681" height="626" alt="Taxi ou livreur indépendant : propriétaire de votre véhicule en 24 mois">
     <h1>Postuler</h1>
@@ -124,8 +125,8 @@ footer { background:var(--blue); color:#fff; padding:20px 0; font-size:14px; } f
       <h3>Restez informé, suivez Wazemi Mobility</h3>
       <p>Les prochaines places disponibles, les arrivées de véhicules et nos offres sont annoncées sur nos pages.</p>
       <div class="actions">
-        <a class="btn primary" href="https://www.facebook.com/profile.php?id=61594298936424" target="_blank" rel="noopener">Suivre sur Facebook</a>
-        <a class="btn" href="https://www.instagram.com/wazemi.mobility" target="_blank" rel="noopener">Suivre sur Instagram</a>
+        <a class="reseau" href="https://www.instagram.com/wazemi.mobility" target="_blank" rel="noopener" aria-label="Suivre Wazemi Mobility sur Instagram" title="Suivre Wazemi Mobility sur Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".25" stop-color="#FA7E1E"/><stop offset=".5" stop-color="#D62976"/><stop offset=".75" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect width="24" height="24" rx="6" fill="url(#ig2)"/><g fill="none" stroke="#fff" stroke-width="1.8"><rect x="4.6" y="4.6" width="14.8" height="14.8" rx="4.4"/><circle cx="12" cy="12" r="3.6"/></g><circle cx="16.4" cy="7.6" r="1.2" fill="#fff"/></svg></a>
+        <a class="reseau" href="https://www.facebook.com/profile.php?id=61594298936424" target="_blank" rel="noopener" aria-label="Suivre Wazemi Mobility sur Facebook" title="Suivre Wazemi Mobility sur Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path fill="#fff" d="M13.6 23.9v-8.4h2.8l.5-3.5h-3.3V9.8c0-1 .5-1.9 2-1.9h1.5V5c-.9-.15-1.800-.23-2.7-.23-2.7 0-4.400 1.65-4.400 4.600V12H7.100v3.500H10v8.4a12 12 0 0 0 3.600 0z"/></svg></a>
       </div>
       <p class="astuce">Activez les notifications pour ne pas manquer une annonce.</p>
     </div>
